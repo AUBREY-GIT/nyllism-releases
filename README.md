@@ -1,5 +1,5 @@
-# Nyllism Editing Software
+# Nyllism
 
-Official downloads and automatic updates for Nyllism Editing Software.
+Official downloads and automatic updates for Nyllism.
 
 Created by Nyllo.
